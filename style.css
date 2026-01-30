@@ -1,0 +1,9 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 8px 24px;
+  background: rgba(150, 149, 144, 0.98);
+  top: 0;
+  z-index: 200;
+}
